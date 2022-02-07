@@ -18,6 +18,10 @@ It disables the Say/Bullhorn buttons if the associated input field is empty.
 ## Global Description Highlights
 A global module that highlights building light status in the description, and displays how many items are available for pickup/target shooting.
 
+## Badge Classifier
+A global module that classifies character badges into a hierarchy on the character info page. The major categories can be collapsed and expanded.
+For career and breath achievement badges, it also displays progress.
+
 # Local Modules
 ## Inventory Tweaks
 A local module that improves the inventory interface.
