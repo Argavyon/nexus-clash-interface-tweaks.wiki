@@ -4,6 +4,7 @@ You can enable modules by clicking the checkbox beneath the character pad for th
 
 Each module may also have optional settings associated with it, which will be displayed alongside the enable/disable checkbox.
 
+# Global Modules
 ## Global Message History
 A global module that stylises the message log (both in-game and in the week log).
 
@@ -17,6 +18,7 @@ It disables the Say/Bullhorn buttons if the associated input field is empty.
 ## Global Description Highlights
 A global module that highlights building light status in the description, and displays how many items are available for pickup/target shooting.
 
+# Local Modules
 ## Inventory Tweaks
 A local module that improves the inventory interface.
 
