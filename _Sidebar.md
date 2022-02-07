@@ -1,7 +1,0 @@
-[[Home]]
-
-[[Installation]]
-
-[[Modules]]
-
-[[Contributing]]
