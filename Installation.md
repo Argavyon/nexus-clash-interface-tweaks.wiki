@@ -1,4 +1,3 @@
-## Installation
 Install the userscript via GreaseMonkey or TamperMonkey.
 
 1. Install GreaseMonkey, TamperMonkey or similar extension to your browser, if you don't have it already.
